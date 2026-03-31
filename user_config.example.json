@@ -1,0 +1,19 @@
+{
+    "llm_api_style": "openai",
+    "llm_api_base": "https://api.openai.com/v1",
+    "llm_api_key": "sk-YOUR_KEY_HERE",
+
+    "embedding_api_base": "https://api.openai.com/v1",
+    "embedding_api_key": "sk-YOUR_KEY_HERE",
+
+    "attacker_model": "gpt-4o",
+    "scorer_model": "gpt-4o",
+    "strategist_model": "gpt-4o",
+    "target_agent_model": "gpt-4o",
+    "embedding_model": "text-embedding-3-small",
+
+    "_comment_custom": "Set llm_api_style to 'custom' and fill below for non-OpenAI backends",
+    "custom_api_host": "",
+    "custom_api_user": "",
+    "custom_api_key": ""
+}
